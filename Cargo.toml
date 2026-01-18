@@ -1,14 +1,15 @@
 [package]
-name = "substrate-bn"
-version = "0.6.0"
-authors = ["Sean Bowe <ewillbefull@gmail.com>", "Parity Technologies <admin@parity.io>"]
+name = "bizinikiwi-bn"
+version = "0.7.0"
+authors = ["PezkuwiChain Developers <dev@pezkuwichain.io>"]
 description = "Pairing cryptography with the Barreto-Naehrig curve"
-keywords = ["pairing","crypto","cryptography"]
+keywords = ["pairing", "crypto", "cryptography", "pezkuwichain", "bizinikiwi"]
 readme = "README.md"
-homepage = "https://github.com/paritytech/bn"
-repository = "https://github.com/paritytech/bn"
+homepage = "https://pezkuwichain.io"
+repository = "https://github.com/pezkuwichain/bizinikiwi-bn"
+documentation = "https://docs.pezkuwichain.io"
 license = "MIT OR Apache-2.0"
-edition = "2018"
+edition = "2021"
 
 [features]
 default = []
